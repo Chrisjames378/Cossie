@@ -1,0 +1,8 @@
+{
+  "name": "Pukekohe Cosmopolitan Club — Contact",
+  "description": "Contact Pukekohe Cosmopolitan Club at 78 Nelson Street, Pukekohe. View live NZ opening statuses for the Main Club, Indweller Restaurant, and MegaStrike Tenpin Bowling & Arcade, courtesy van info, and holiday hours.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
